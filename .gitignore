@@ -1,5 +1,5 @@
 vim/plugged/*
 fonts/*
 
-# Python bytecode (tts/)
+# Python bytecode
 __pycache__/
